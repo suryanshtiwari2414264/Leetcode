@@ -168,6 +168,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0147-insertion-sort-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0147-insertion-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0622-design-circular-queue](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0622-design-circular-queue) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
