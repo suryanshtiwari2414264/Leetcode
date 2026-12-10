@@ -11,18 +11,27 @@
 class Solution {
 public:
     ListNode* middleNode(ListNode* head) {
-        int count =0;
-        int n;
-        ListNode* temp = head;
-        while(temp!=nullptr){
-            count++;
-            temp = temp->next;
+        
+        // int count =0;
+        // int n;
+        // ListNode* temp = head;
+        // while(temp!=nullptr){
+        //     count++;
+        //     temp = temp->next;
+        // }
+        // temp = head;
+        // n = count/2;
+        // while(n--){
+        //     temp = temp->next;
+        // }
+        // return temp;
+    // ANOTHER OPTIMAL APPROACH
+        ListNode* slow = head;
+        ListNode* fast = head;
+        while(fast != nullptr && fast->next != nullptr){
+            slow = slow->next;
+            fast = fast->next->next;
         }
-        temp = head;
-        n = count/2;
-        while(n--){
-            temp = temp->next;
-        }
-        return temp;
+        return slow;
     }
 };
