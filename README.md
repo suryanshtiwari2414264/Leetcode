@@ -569,6 +569,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2368-reachable-nodes-with-restrictions) |
 ## Binary Indexed Tree
 |  |
