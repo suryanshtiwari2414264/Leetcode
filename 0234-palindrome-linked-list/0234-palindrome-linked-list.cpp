@@ -8,6 +8,8 @@
  *     ListNode(int x, ListNode *next) : val(x), next(next) {}
  * };
  */
+
+// BY USING EXTRA SPACE SC=O(N) AND TC=O(2N)
 // class Solution {
 // public:
 //     bool isPalindrome(ListNode* head) {
@@ -31,6 +33,7 @@
 //     }
 // };
 
+// WITHOUT USING EXTRA SPACE AND TC= O(N)
 class Solution {
 public:
     bool isPalindrome(ListNode* head){
