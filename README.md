@@ -83,6 +83,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0141-linked-list-cycle](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0189-rotate-array) |
@@ -168,6 +169,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0083-remove-duplicates-from-sorted-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0086-partition-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0141-linked-list-cycle](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0147-insertion-sort-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0147-insertion-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -221,6 +223,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0141-linked-list-cycle](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0169-majority-element) |
@@ -598,4 +601,8 @@ In this repository you all will be able to see my leetcode problem solving capab
 |  |
 | ------- |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
