@@ -349,6 +349,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0191-number-of-1-bits) |
 | [1382-balance-a-binary-search-tree](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1382-balance-a-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Tree
@@ -465,6 +466,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0342-power-of-four) |
