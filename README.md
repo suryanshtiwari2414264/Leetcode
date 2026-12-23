@@ -28,6 +28,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0128-longest-consecutive-sequence](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0200-number-of-islands) |
@@ -469,6 +470,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 |  |
 | ------- |
 | [0136-single-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0231-power-of-two) |
