@@ -34,6 +34,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0200-number-of-islands](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0239-sliding-window-maximum) |
+| [0260-single-number-iii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -474,6 +475,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0190-reverse-bits](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0231-power-of-two) |
+| [0260-single-number-iii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0342-power-of-four) |
 | [0645-set-mismatch](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0645-set-mismatch) |
