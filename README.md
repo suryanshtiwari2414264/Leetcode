@@ -141,6 +141,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | ------- |
 | [0002-add-two-numbers](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0007-reverse-integer) |
+| [0029-divide-two-integers](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0069-sqrtx) |
@@ -470,6 +471,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0190-reverse-bits) |
