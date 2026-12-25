@@ -154,6 +154,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
@@ -420,6 +421,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0543-diameter-of-binary-tree](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0733-flood-fill) |
 | [0968-binary-tree-cameras](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0968-binary-tree-cameras) |
@@ -482,6 +484,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0268-missing-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0342-power-of-four) |
 | [0645-set-mismatch](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Binary Search Tree
@@ -511,6 +514,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0463-island-perimeter](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0733-flood-fill) |
 | [0752-open-the-lock](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0752-open-the-lock) |
