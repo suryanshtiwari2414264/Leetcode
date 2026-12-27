@@ -163,6 +163,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3875-construct-uniform-parity-array-i](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3886-sum-of-sortable-integers](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -170,6 +171,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -313,6 +315,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
