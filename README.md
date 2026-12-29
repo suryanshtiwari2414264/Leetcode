@@ -18,6 +18,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0046-permutations](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0078-subsets) |
@@ -111,6 +112,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | ------- |
 | [0042-trapping-rain-water](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0509-fibonacci-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0509-fibonacci-number) |
@@ -224,6 +226,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0135-candy) |
 | [0455-assign-cookies](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0860-lemonade-change) |
