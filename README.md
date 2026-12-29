@@ -69,6 +69,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [2368-reachable-nodes-with-restrictions](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3665-twisted-mirror-path-count) |
@@ -118,6 +119,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0509-fibonacci-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0509-fibonacci-number) |
 | [0968-binary-tree-cameras](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0968-binary-tree-cameras) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3665-twisted-mirror-path-count) |
 ## Stack
 |  |
@@ -506,6 +508,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0645-set-mismatch](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0645-set-mismatch) |
 | [0672-bulb-switcher-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Binary Search Tree
 |  |
@@ -620,6 +623,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0547-number-of-provinces](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0547-number-of-provinces) |
 | [1791-find-center-of-star-graph](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2368-reachable-nodes-with-restrictions) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -652,4 +656,12 @@ In this repository you all will be able to see my leetcode problem solving capab
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0319-bulb-switcher) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
