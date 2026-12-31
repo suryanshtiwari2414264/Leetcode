@@ -673,4 +673,8 @@ In this repository you all will be able to see my leetcode problem solving capab
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
