@@ -221,6 +221,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0035-search-insert-position](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0278-first-bad-version) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -684,4 +685,8 @@ In this repository you all will be able to see my leetcode problem solving capab
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
