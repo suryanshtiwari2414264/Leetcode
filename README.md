@@ -36,6 +36,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0189-rotate-array](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0268-missing-number) |
@@ -258,6 +259,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0160-intersection-of-two-linked-lists](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
@@ -299,6 +301,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 | [0147-insertion-sort-list](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0147-insertion-sort-list) |
 | [0169-majority-element](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0435-non-overlapping-intervals) |
@@ -498,6 +501,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0229-majority-element-ii) |
 | [1267-count-servers-that-communicate](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -569,6 +573,7 @@ In this repository you all will be able to see my leetcode problem solving capab
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/suryanshtiwari2414264/Leetcode/tree/master/0229-majority-element-ii) |
 ## Union-Find
 |  |
 | ------- |
